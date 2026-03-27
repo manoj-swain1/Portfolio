@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "For premium smooth scroll and section reveal animations"
+  "react-countup": "For animated number counters in the hero section stats"
+  "lucide-react": "For beautiful crisp iconography throughout the portfolio"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-bg.png"
+    description: "Abstract dark mode fintech background with subtle glowing neon blue and purple electric lines, glassmorphism effect, premium high-end aesthetic"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/avatar.png"
+    description: "Minimalist abstract 3D stylized professional male avatar icon, dark theme, subtle neon rim lighting, high quality, facing forward"
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a pure frontend portfolio application.
+  - No backend API calls are necessary; all data is contained within the components.
+  - Smooth scrolling is implemented using native CSS and React state for the active section.
